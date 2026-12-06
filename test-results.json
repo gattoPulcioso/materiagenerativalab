@@ -1,0 +1,52 @@
+{
+  "brushes": [
+    {
+      "name": "Temporal 08 \u2014 Inchiostro filiforme",
+      "used": 20.498114497603062,
+      "initial": 21.4176781537783,
+      "remaining": 0.9195636561752626,
+      "added": 39.79708929709617,
+      "distance": 850.417711717939,
+      "massError": -2.4868995751603507e-14,
+      "maxMassError": 2.444721758365631e-09,
+      "afterEvolutionError": 1.8917489796876907e-09,
+      "replay": true
+    },
+    {
+      "name": "Calligrafico secco \u2014 compatto",
+      "used": 5730.205151104359,
+      "initial": 13176.68321081104,
+      "remaining": 7446.478059706684,
+      "added": 21602.873419662967,
+      "distance": 854.3347258975466,
+      "massError": -3.637978807091713e-12,
+      "maxMassError": 2.444721758365631e-09,
+      "afterEvolutionError": 2.444721758365631e-09,
+      "replay": true
+    },
+    {
+      "name": "Temporal 01 \u2014 Extreme umido",
+      "used": 1094.8818474836046,
+      "initial": 1759.751098216555,
+      "remaining": 664.8692507329496,
+      "added": 3749.970327631323,
+      "distance": 849.9184612672759,
+      "massError": 6.821210263296962e-13,
+      "maxMassError": 2.444721758365631e-09,
+      "afterEvolutionError": 2.240994945168495e-09,
+      "replay": true
+    }
+  ],
+  "autoBrushEvents": 3,
+  "noGestures": true,
+  "legacyReplay": true,
+  "ui": {
+    "import": true,
+    "generation_selected_brush": true,
+    "add_to_existing": true,
+    "manual_continuous": true,
+    "replay_pixel_identical": true,
+    "save_reopen": true,
+    "errors": []
+  }
+}
