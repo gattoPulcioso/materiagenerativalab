@@ -1,0 +1,16 @@
+{
+  "add_preserves_pixels": true,
+  "existing_mass_preserved": true,
+  "mix_load": true,
+  "mixed_brush_and_pour": true,
+  "replay_identical": true,
+  "palette_import_remapped": true,
+  "eyedropper": true,
+  "errors": [],
+  "mass_error": 1.013597739074612e-06,
+  "startup_generation_reduced_size": true,
+  "legacy_recipe_v35": true,
+  "hq_1x_identical": true,
+  "palette_retained_new_canvas": true,
+  "extra_errors": []
+}

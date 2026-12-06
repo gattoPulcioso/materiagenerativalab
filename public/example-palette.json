@@ -1,0 +1,115 @@
+{
+  "format": "materia-palette",
+  "version": 1,
+  "support": "#ede5d7",
+  "pigments": [
+    {
+      "name": "Pigmento 1",
+      "color": "#d6d7dc",
+      "props": {
+        "diffusion": 0.82,
+        "drag": 0.78,
+        "settle": 0.38,
+        "capillary": 0.82,
+        "stain": 0.58,
+        "bloom": 0.8,
+        "separation": 0.18,
+        "opacity": 0.18
+      }
+    },
+    {
+      "name": "Pigmento 2",
+      "color": "#c0cfdd",
+      "props": {
+        "diffusion": 0.7,
+        "drag": 0.72,
+        "settle": 0.46,
+        "capillary": 0.64,
+        "stain": 0.64,
+        "bloom": 0.62,
+        "separation": 0.26,
+        "opacity": 0.32
+      }
+    },
+    {
+      "name": "Pigmento 3",
+      "color": "#869ebd",
+      "props": {
+        "diffusion": 0.76,
+        "drag": 0.68,
+        "settle": 0.4,
+        "capillary": 0.72,
+        "stain": 0.6,
+        "bloom": 0.74,
+        "separation": 0.2,
+        "opacity": 0.24
+      }
+    },
+    {
+      "name": "Pigmento 4",
+      "color": "#bbb1c4",
+      "props": {
+        "diffusion": 0.9,
+        "drag": 0.82,
+        "settle": 0.3,
+        "capillary": 0.88,
+        "stain": 0.54,
+        "bloom": 0.84,
+        "separation": 0.12,
+        "opacity": 0.1
+      }
+    },
+    {
+      "name": "Pigmento 5",
+      "color": "#e57a2f",
+      "props": {
+        "diffusion": 0.48,
+        "drag": 0.4,
+        "settle": 0.52,
+        "capillary": 0.5,
+        "stain": 0.72,
+        "bloom": 0.46,
+        "separation": 0.36,
+        "opacity": 0.42
+      }
+    },
+    {
+      "name": "Corallo",
+      "color": "#b54b3a",
+      "props": {
+        "diffusion": 0.65,
+        "drag": 0.7,
+        "settle": 0.45,
+        "capillary": 0.64,
+        "stain": 0.6,
+        "bloom": 0.62,
+        "separation": 0.26,
+        "opacity": 0.32
+      }
+    },
+    {
+      "name": "Miscela 3/6 \u00b7 40% B",
+      "color": "#977576",
+      "props": {
+        "diffusion": 0.716,
+        "drag": 0.688,
+        "settle": 0.42000000000000004,
+        "capillary": 0.688,
+        "stain": 0.6,
+        "bloom": 0.692,
+        "separation": 0.224,
+        "opacity": 0.272
+      },
+      "components": [
+        {
+          "index": 2,
+          "weight": 0.6
+        },
+        {
+          "index": 5,
+          "weight": 0.4
+        }
+      ]
+    }
+  ]
+}
