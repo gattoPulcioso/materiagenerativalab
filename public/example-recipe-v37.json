@@ -1,0 +1,445 @@
+{
+  "format": "materia-deep-fusion",
+  "version": 5,
+  "config": {
+    "mode": "frankenthaler",
+    "seed": 4179,
+    "width": 240,
+    "height": 310,
+    "palette": [
+      "#ede5d7",
+      "#d6d7dc",
+      "#c0cfdd",
+      "#869ebd",
+      "#bbb1c4",
+      "#e57a2f",
+      "#a0b5cc"
+    ],
+    "pigments": [
+      {
+        "name": "Pigmento 1",
+        "color": "#d6d7dc",
+        "props": {
+          "diffusion": 0.82,
+          "drag": 0.78,
+          "settle": 0.38,
+          "capillary": 0.82,
+          "stain": 0.58,
+          "bloom": 0.8,
+          "separation": 0.18,
+          "opacity": 0.18
+        }
+      },
+      {
+        "name": "Pigmento 2",
+        "color": "#c0cfdd",
+        "props": {
+          "diffusion": 0.7,
+          "drag": 0.72,
+          "settle": 0.46,
+          "capillary": 0.64,
+          "stain": 0.64,
+          "bloom": 0.62,
+          "separation": 0.26,
+          "opacity": 0.32
+        }
+      },
+      {
+        "name": "Pigmento 3",
+        "color": "#869ebd",
+        "props": {
+          "diffusion": 0.76,
+          "drag": 0.68,
+          "settle": 0.4,
+          "capillary": 0.72,
+          "stain": 0.6,
+          "bloom": 0.74,
+          "separation": 0.2,
+          "opacity": 0.24
+        }
+      },
+      {
+        "name": "Pigmento 4",
+        "color": "#bbb1c4",
+        "props": {
+          "diffusion": 0.9,
+          "drag": 0.82,
+          "settle": 0.3,
+          "capillary": 0.88,
+          "stain": 0.54,
+          "bloom": 0.84,
+          "separation": 0.12,
+          "opacity": 0.1
+        }
+      },
+      {
+        "name": "Pigmento 5",
+        "color": "#e57a2f",
+        "props": {
+          "diffusion": 0.48,
+          "drag": 0.4,
+          "settle": 0.52,
+          "capillary": 0.5,
+          "stain": 0.72,
+          "bloom": 0.46,
+          "separation": 0.36,
+          "opacity": 0.42
+        }
+      },
+      {
+        "name": "Miscela 2/3 \u00b7 50% B",
+        "color": "#a0b5cc",
+        "props": {
+          "diffusion": 0.73,
+          "drag": 0.7,
+          "settle": 0.43000000000000005,
+          "capillary": 0.6799999999999999,
+          "stain": 0.62,
+          "bloom": 0.6799999999999999,
+          "separation": 0.23,
+          "opacity": 0.28
+        },
+        "components": [
+          {
+            "index": 1,
+            "weight": 0.5
+          },
+          {
+            "index": 2,
+            "weight": 0.5
+          }
+        ]
+      }
+    ],
+    "fusion": {
+      "deepFusion": 88,
+      "bloomStrength": 82,
+      "capillarySpread": 76,
+      "gravityDrift": 52,
+      "stainDepth": 78,
+      "pigmentSeparation": 38,
+      "dryingDelay": 72,
+      "softEdgePersistence": 84
+    },
+    "canvas": {
+      "absorbency": 82,
+      "grain": 28,
+      "anisotropyX": 18,
+      "anisotropyY": 42,
+      "tiltX": 4,
+      "tiltY": 18,
+      "wetEdgeMemory": 80
+    },
+    "sequence": {
+      "preWet": 74,
+      "largeStains": 4,
+      "secondaryStains": 5,
+      "accentDroplets": 4,
+      "evolveDuringPlacement": 5,
+      "evolveBetweenGestures": 5,
+      "finalEvolution": 8
+    },
+    "modelVersion": 5,
+    "composition": {
+      "fieldSize": 100,
+      "secondarySize": 100,
+      "accentSize": 100,
+      "negativeSpace": 55,
+      "concentration": 100,
+      "fitCoverage": true
+    },
+    "roles": {
+      "primaryA": 5,
+      "primaryB": 2,
+      "primaryC": 1,
+      "primaryD": 4,
+      "secondaryA": 0,
+      "secondaryB": 2,
+      "secondaryC": 3,
+      "secondaryD": 4,
+      "secondaryE": 5,
+      "accent": 4
+    },
+    "gesture": {
+      "presetIndex": 0,
+      "brush": {
+        "name": "Temporal 08 \u2014 Inchiostro filiforme",
+        "brush": {
+          "size": 9,
+          "pressure": 42,
+          "stiffness": 100,
+          "spread": 55,
+          "tilt": 35,
+          "speed": 45,
+          "load": 80,
+          "depletion": 48,
+          "stickSlip": 75,
+          "bundleVariance": 65,
+          "inertia": 45,
+          "flyWhite": 65,
+          "wetness": 58,
+          "viscosity": 25,
+          "concentration": 90,
+          "opacity": 47,
+          "granulation": 85,
+          "adhesion": 65,
+          "feed": 25,
+          "type": "graphite",
+          "color": "#25231d"
+        },
+        "paper": {
+          "roughness": 48,
+          "grain": 32,
+          "friction": 49,
+          "porosity": 60,
+          "absorb": 25,
+          "moisture": 0,
+          "fiberResistance": 58,
+          "fiberDirection": 35,
+          "fiberCoherence": 60,
+          "seed": 41,
+          "profile": "cold"
+        }
+      },
+      "scale": 90,
+      "variation": 40,
+      "fidelity": 100,
+      "amount": 0,
+      "ink": 5
+    },
+    "layout": {
+      "target": 0.55,
+      "estimated": 0.544921875,
+      "min": 0.337890625,
+      "max": 0.7164713541666667,
+      "fitScale": 1
+    }
+  },
+  "events": [
+    {
+      "type": "prewet",
+      "x": 0.41525795889552686,
+      "y": 0.4326327268546447,
+      "rx": 0.22511107222661378,
+      "ry": 0.27744537786245344,
+      "amount": 0.3578197420349345,
+      "seed": 2644408179
+    },
+    {
+      "type": "prewet",
+      "x": 0.628267751922831,
+      "y": 0.28798011369537563,
+      "rx": 0.25280239169076085,
+      "ry": 0.2982374061882496,
+      "amount": 0.49127146056322385,
+      "seed": 1063957654
+    },
+    {
+      "type": "pour",
+      "kind": "pool",
+      "color": 5,
+      "x": 0.41525795889552686,
+      "y": 0.4326327268546447,
+      "rx": 0.2009920287737623,
+      "ry": 0.24771908737719056,
+      "angle": -0.5600802822737023,
+      "seed": 2579050899,
+      "water": 1.1622085279303542,
+      "pigment": 0.4208739715246484,
+      "rough": 0.7212137007340789,
+      "role": "primary"
+    },
+    {
+      "type": "pour",
+      "kind": "flood",
+      "color": 2,
+      "x": 0.628267751922831,
+      "y": 0.28798011369537563,
+      "rx": 0.22571642115246504,
+      "ry": 0.2662833983823657,
+      "angle": 0.16016574742970988,
+      "seed": 1772675499,
+      "water": 1.3177653224277672,
+      "pigment": 0.38839894289150834,
+      "rough": 0.7415727988258005,
+      "role": "primary"
+    },
+    {
+      "type": "pour",
+      "kind": "pour",
+      "color": 1,
+      "x": 0.5899553664168343,
+      "y": 0.6110686061484739,
+      "rx": 0.23919710313435644,
+      "ry": 0.3640332727879286,
+      "angle": 0.10886892076814544,
+      "seed": 3902201418,
+      "water": 1.2088751750572977,
+      "pigment": 0.3121056778561324,
+      "rough": 0.776849788799882,
+      "role": "primary"
+    },
+    {
+      "type": "pour",
+      "kind": "pool",
+      "color": 4,
+      "x": 0.5699822248192504,
+      "y": 0.47394269793760035,
+      "rx": 0.24578623974695804,
+      "ry": 0.2817811556905508,
+      "angle": -0.1758176598115824,
+      "seed": 2809147117,
+      "water": 1.207229832729354,
+      "pigment": 0.3315625224066898,
+      "rough": 0.8230284909158946,
+      "role": "primary"
+    },
+    {
+      "type": "step",
+      "n": 5
+    },
+    {
+      "type": "pour",
+      "kind": "veil",
+      "color": 0,
+      "x": 0.5387663394678385,
+      "y": 0.4942030702298507,
+      "rx": 0.08520674400031567,
+      "ry": 0.19558946993201973,
+      "angle": -0.21795781183755025,
+      "seed": 78557138,
+      "water": 0.7527500176800813,
+      "pigment": 0.21988301219721326,
+      "rough": 0.8605192059651018,
+      "role": "secondary"
+    },
+    {
+      "type": "pour",
+      "kind": "pour",
+      "color": 2,
+      "x": 0.4590357465017587,
+      "y": 0.6085312773985788,
+      "rx": 0.07795241571031511,
+      "ry": 0.11801357636228205,
+      "angle": -0.5265801137546077,
+      "seed": 3408167681,
+      "water": 0.7105544611892417,
+      "pigment": 0.23513723612192552,
+      "rough": 0.7441166026517749,
+      "role": "secondary"
+    },
+    {
+      "type": "pour",
+      "kind": "edge",
+      "color": 3,
+      "x": 0.7003361632255838,
+      "y": 0.44448352889623494,
+      "rx": 0.07679252205416562,
+      "ry": 0.11369335931725802,
+      "angle": 0.22808229862712323,
+      "seed": 3556645981,
+      "water": 0.8117962111672923,
+      "pigment": 0.19287741664540953,
+      "rough": 0.8610815017670393,
+      "role": "secondary"
+    },
+    {
+      "type": "pour",
+      "kind": "veil",
+      "color": 4,
+      "x": 0.6856561136944219,
+      "y": 0.39741493729408833,
+      "rx": 0.17605965905822812,
+      "ry": 0.2095635262411088,
+      "angle": -0.2442642313078977,
+      "seed": 1172155208,
+      "water": 0.7578297784351918,
+      "pigment": 0.19335388654761482,
+      "rough": 0.8447399515286088,
+      "role": "secondary"
+    },
+    {
+      "type": "pour",
+      "kind": "veil",
+      "color": 5,
+      "x": 0.5678936391137541,
+      "y": 0.47810068675782535,
+      "rx": 0.12408113094978035,
+      "ry": 0.15872342822141947,
+      "angle": -0.3585010229377076,
+      "seed": 3180724756,
+      "water": 0.7967410320374503,
+      "pigment": 0.2431599195655435,
+      "rough": 0.740899532288313,
+      "role": "secondary"
+    },
+    {
+      "type": "step",
+      "n": 5
+    },
+    {
+      "type": "pour",
+      "kind": "stain",
+      "color": 4,
+      "x": 0.6840579587733373,
+      "y": 0.7555990448100492,
+      "rx": 0.027283442619722334,
+      "ry": 0.014425509991124272,
+      "angle": 0.21781163709238172,
+      "seed": 1898720489,
+      "water": 0.3003330729901791,
+      "pigment": 0.23921635838225483,
+      "rough": 0.65,
+      "role": "accent"
+    },
+    {
+      "type": "pour",
+      "kind": "edge",
+      "color": 4,
+      "x": 0.6200495826127008,
+      "y": 0.310550861700438,
+      "rx": 0.017382604340091347,
+      "ry": 0.021267387992702426,
+      "angle": 0.9832398252328858,
+      "seed": 1320557962,
+      "water": 0.1835798605903983,
+      "pigment": 0.3492982196621597,
+      "rough": 0.65,
+      "role": "accent"
+    },
+    {
+      "type": "pour",
+      "kind": "stain",
+      "color": 4,
+      "x": 0.3714133867667988,
+      "y": 0.30146471858676527,
+      "rx": 0.02068155476357788,
+      "ry": 0.015456479187123479,
+      "angle": 0.4965701464097947,
+      "seed": 3731482401,
+      "water": 0.21184480991214513,
+      "pigment": 0.268084014672786,
+      "rough": 0.65,
+      "role": "accent"
+    },
+    {
+      "type": "pour",
+      "kind": "edge",
+      "color": 4,
+      "x": 0.3529014935577288,
+      "y": 0.6440002729808911,
+      "rx": 0.015983135574497282,
+      "ry": 0.015366758261807263,
+      "angle": 0.5663059784565121,
+      "seed": 1077330451,
+      "water": 0.3040444710478187,
+      "pigment": 0.3950325127132237,
+      "rough": 0.65,
+      "role": "accent"
+    },
+    {
+      "type": "step",
+      "n": 8
+    }
+  ]
+}
