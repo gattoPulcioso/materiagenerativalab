@@ -1,38 +1,179 @@
-[
-  {
+{
+  "source": "MATERIA 4.6 Vercel",
+  "engineTests128x108": [
+    {
+      "mode": "structured",
+      "seed": 7822,
+      "offHash": "8a6851664f31a3db73903d48f3d20b8c1bf4963bdb2c3e6ec6c59a2916935626",
+      "offNegative": 0.148578811369509,
+      "eventsA": 44,
+      "onHash": "349a10f430180657083be3d126ccdd9b0b6ada0752b851de4158674c0aebe9d3",
+      "replayExact": true,
+      "onNegative": 0,
+      "foregroundNegative": 0.003875968992248069,
+      "minGroundMass": 0.3226446807384491,
+      "maxGroundMass": 0.4584536552429199,
+      "groundCoverage": 1,
+      "target": 0,
+      "eventsB": 47,
+      "massError": 1.0178562661167234e-05,
+      "disabledMatchesV46": true
+    },
+    {
+      "mode": "tectonic",
+      "seed": 4179,
+      "offHash": "69475be501c6822e86af2d0340ffd59929a9fce44d98600782c019ad7b0a8066",
+      "offNegative": 0.14405684754521964,
+      "eventsA": 44,
+      "onHash": "3e2cfd3f8cfe0c93edfd4652210e39b364b4272a7ad74b66b29ce0bc11647493",
+      "replayExact": true,
+      "onNegative": 0,
+      "foregroundNegative": 0,
+      "minGroundMass": 0.3336869180202484,
+      "maxGroundMass": 0.45928096771240234,
+      "groundCoverage": 1,
+      "target": 0,
+      "eventsB": 47,
+      "massError": 2.5221568648703396e-05,
+      "disabledMatchesV46": true
+    },
+    {
+      "mode": "frankenthaler",
+      "seed": 12345,
+      "offHash": "f5a61cc09842ba89c4b56df40150df7f686b2154bb6659a3f332b88df81c2718",
+      "offNegative": 0.1531007751937985,
+      "eventsA": 15,
+      "onHash": "4b1082f93bc92d9b5f3f58af3b472932d7c0f33e320a0a33163206f0fbc06d96",
+      "replayExact": true,
+      "onNegative": 0,
+      "foregroundNegative": 0,
+      "minGroundMass": 0.31807994842529297,
+      "maxGroundMass": 0.46381205320358276,
+      "groundCoverage": 1,
+      "target": 0,
+      "eventsB": 18,
+      "massError": 2.1066589397378266e-06,
+      "disabledMatchesV46": true
+    },
+    {
+      "mode": "fields",
+      "seed": 108908,
+      "offHash": "0e7d994826afd4970bf8b6c2c2444a44f910452d006a60458a24eb3c060cb264",
+      "offNegative": 0.10012919896640826,
+      "eventsA": 15,
+      "onHash": "a0bbfcfccb696c1ced3918831e617e512651513871291dcb59fa6a53510eb27a",
+      "replayExact": true,
+      "onNegative": 0,
+      "foregroundNegative": 0.0012919896640827266,
+      "minGroundMass": 0.3332618474960327,
+      "maxGroundMass": 0.45989546179771423,
+      "groundCoverage": 1,
+      "target": 0,
+      "eventsB": 18,
+      "massError": 6.6173688537674025e-06,
+      "disabledMatchesV46": true
+    },
+    {
+      "mode": "atmosphere",
+      "seed": 31337,
+      "offHash": "1bb8358d274c0d087dcd5c92ff86a9cc308d2afe40e0723d1adec33189ae7f3a",
+      "offNegative": 0.2603359173126615,
+      "eventsA": 15,
+      "onHash": "acc21669f84b358a29c1bc24ae7ed9c64e3752c0c48134406dde005907f18706",
+      "replayExact": true,
+      "onNegative": 0,
+      "foregroundNegative": 0.014857881136950857,
+      "minGroundMass": 0.10464048385620117,
+      "maxGroundMass": 0.1405385136604309,
+      "groundCoverage": 1,
+      "target": 0,
+      "eventsB": 18,
+      "massError": 2.7342521207174286e-06,
+      "disabledMatchesV46": true
+    },
+    {
+      "mode": "landscape",
+      "seed": 0,
+      "offHash": "3a2120d7ec2fd99cd0a6971b932cb7cff2f304addee8d7ea1bf785e1245410e8",
+      "offNegative": 0.16279069767441856,
+      "eventsA": 15,
+      "onHash": "7b3b98a5b8adc52c8a8b142b06612ddd419328d31e86327059ccff441ce3db46",
+      "replayExact": true,
+      "onNegative": 0,
+      "foregroundNegative": 0.0012919896640827266,
+      "minGroundMass": 0.33729448914527893,
+      "maxGroundMass": 0.4667063355445862,
+      "groundCoverage": 1,
+      "target": 0,
+      "eventsB": 18,
+      "massError": 7.5169073170400225e-06,
+      "disabledMatchesV46": true
+    }
+  ],
+  "browser128x108": {
+    "defaultOff": true,
+    "enabled": {
+      "enabled": true,
+      "strength": 55
+    },
+    "prefix": [
+      {
+        "type": "pour",
+        "kind": "flood",
+        "role": "fullCanvasGround",
+        "color": 0,
+        "x": 0.5,
+        "y": 0.5,
+        "rx": 1.35,
+        "ry": 1.35,
+        "angle": 0,
+        "rough": 0.06,
+        "water": 0.1,
+        "pigment": 0.47600000000000003,
+        "seed": 3337157279
+      },
+      {
+        "type": "pour",
+        "kind": "veil",
+        "role": "fullCanvasGround",
+        "color": 1,
+        "x": 0.5434208193421364,
+        "y": 0.2921190747618675,
+        "rx": 0.8318520559929312,
+        "ry": 0.7071032091788948,
+        "angle": 0.3931709669530392,
+        "rough": 0.48,
+        "water": 0.08,
+        "pigment": 0.07700000000000001,
+        "seed": 2927969920
+      },
+      {
+        "type": "sealLayer",
+        "level": -1,
+        "fullCanvasGround": true
+      }
+    ],
+    "status": "Opera corrente: fondo depositato sul 100.0% della tela · intervalli fra le masse 0.4%.",
+    "replayExact": true,
+    "disabledAgain": true,
+    "errors": []
+  },
+  "affioramento490x410": {
+    "size": [
+      490,
+      410
+    ],
     "seed": 7822,
-    "index": 6,
-    "role": "primaryA",
-    "color": 1,
-    "hex": "#0b804d",
-    "eventsA": 48,
-    "eventsB": 50,
-    "otherEventsPreserved": true,
-    "replayExact": true,
-    "disabledExact": true
+    "groundCoverage": true,
+    "foregroundNegative": 0.003961189246929009,
+    "affAccepted": 0,
+    "affSkipped": 4,
+    "corridor": null,
+    "replayExact": true
   },
-  {
-    "seed": 4179,
-    "index": 6,
-    "role": "primaryA",
-    "color": 1,
-    "hex": "#b94a36",
-    "eventsA": 48,
-    "eventsB": 50,
-    "otherEventsPreserved": true,
-    "replayExact": true,
-    "disabledExact": true
-  },
-  {
-    "seed": 108908,
-    "index": 6,
-    "role": "primaryA",
-    "color": 1,
-    "hex": "#e9c85d",
-    "eventsA": 48,
-    "eventsB": 50,
-    "otherEventsPreserved": true,
-    "replayExact": true,
-    "disabledExact": true
-  }
-]
+  "limits": [
+    "Rendering HQ e deploy remoto non eseguiti",
+    "Affioramento: nel test seed 7822 a tela piena non resta un corridoio utile; quattro gesti scartati.",
+    "Non validato il comportamento estetico su tutte le palette/seed."
+  ]
+}
