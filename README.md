@@ -1,5 +1,7 @@
-# MATERIA 3.9 — Paint Body
+# MATERIA 4.6 — Vercel
 
-Applicazione statica, nessuna dipendenza. Aprire public/index.html oppure pubblicare il contenuto dello ZIP come repository Vercel. Il file vercel.json imposta outputDirectory: public e nessuna compilazione applicativa. Framework Other, Root Directory ./ . Deploy remoto non verificato.
+Estrarre lo ZIP nella root del repository (senza cartella contenitore). Framework Preset: Other; Root Directory: ./; Output Directory: public. Le altre impostazioni sono nel vercel.json. Nessuna dipendenza o variabile d’ambiente.
 
-Preset iniziale: Verde materico — impasto opaco. Il nuovo pannello Materia / Opacità appare nelle due modalità strutturate. La ricetta di prova è public/verde-materico-v39.json. Vedi README-MATERIA.md per controlli, modello e limiti. I file di esempio delle versioni precedenti sono conservati.
+Questa versione ripristina le funzioni condivise della 4.5 mancanti nella prima 4.6 e corregge il selettore dei ruoli delle campiture. La costruzione a pennellate resta facoltativa, per una sola campitura idonea in Structured Fields e Tectonic, senza vincoli sul colore o sul seed.
+
+Test: sintassi JavaScript e simulazione Node a 128 × 108 su tre seed/palette (vedi test-results.json). Non verificati: interfaccia browser, rendering HQ, deploy remoto e qualità estetica estesa. Gli esempi sono ricette originali della 4.5, non risultati della 4.6.
